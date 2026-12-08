@@ -1,11 +1,23 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-هان بضيف رابط البيكسل 
+<!-- TikTok Pixel Code Start -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+
+  ttq.load('DCC0IC3C77U4IHGGU0I0');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- TikTok Pixel Code End -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover">
-<title>Abeer | تواصل عبر واتساب</title>
-<meta name="description" content="تواصل مع Abeer عبر واتساب لحجز طلبك بسرعة.">
+<title>ريم | تواصل عبر واتساب</title>
+<meta name="description" content="تواصل مع ريم عبر واتساب لحجز طلبك بسرعة.">
 <!-- خط Tajawal لتطابق الخط في التصميم -->
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <!-- FontAwesome للأيقونات -->
@@ -49,7 +61,8 @@ body{display:flex;justify-content:center;align-items:center;padding:15px;overflo
     position:relative;
     width:100px;
     height:100px;
-    margin-bottom:25px;
+    margin:0 auto 25px;
+    display:block;
     text-decoration:none;
 }
 
@@ -130,7 +143,8 @@ body{display:flex;justify-content:center;align-items:center;padding:15px;overflo
 .whatsapp-main-btn{
     width:150px;
     height:150px;
-    background-color:#25d366;
+    background:radial-gradient(circle at 30% 25%, #4ef08c 0%, #25d366 55%, #128c4a 100%);
+    border:3px solid rgba(255,255,255,0.18);
     border-radius:50%;
     display:flex;
     justify-content:center;
@@ -139,6 +153,22 @@ body{display:flex;justify-content:center;align-items:center;padding:15px;overflo
     margin-bottom:40px;
     box-shadow:0 0 45px rgba(37, 211, 102, 0.45);
     transition:transform 0.3s ease, box-shadow 0.3s ease;
+    animation:wa-pulse 2s infinite;
+}
+
+@keyframes wa-pulse{
+    0%{box-shadow:0 0 0 0 rgba(37,211,102,0.55), 0 0 45px rgba(37,211,102,0.45)}
+    70%{box-shadow:0 0 0 28px rgba(37,211,102,0), 0 0 45px rgba(37,211,102,0.45)}
+    100%{box-shadow:0 0 0 0 rgba(37,211,102,0), 0 0 45px rgba(37,211,102,0.45)}
+}
+
+@keyframes wa-glow{
+    0%,100%{box-shadow:0 6px 20px rgba(37,211,102,0.35)}
+    50%{box-shadow:0 8px 32px rgba(37,211,102,0.65)}
+}
+
+@media (prefers-reduced-motion:reduce){
+    .whatsapp-main-btn,.gold-button{animation:none}
 }
 
 .whatsapp-main-btn:hover{
@@ -149,6 +179,7 @@ body{display:flex;justify-content:center;align-items:center;padding:15px;overflo
 .whatsapp-main-btn i{
     color:#ffffff;
     font-size:90px;
+    filter:drop-shadow(0 4px 6px rgba(0,0,0,0.25));
 }
 
 .gold-line{
@@ -162,22 +193,23 @@ body{display:flex;justify-content:center;align-items:center;padding:15px;overflo
 .gold-button{
     width:100%;
     height:60px;
-    background:linear-gradient(180deg, #f7d283 0%, #e5a93c 100%);
+    background:linear-gradient(180deg, #3be37c 0%, #1faa52 100%);
     border-radius:30px;
     display:flex;
     align-items:center;
     justify-content:space-between;
     padding:0 20px;
     text-decoration:none;
-    color:#000000;
-    box-shadow:0 6px 20px rgba(229, 169, 60, 0.3);
+    color:#ffffff;
+    box-shadow:0 6px 20px rgba(37, 211, 102, 0.35);
     transition:transform 0.2s ease, box-shadow 0.2s ease;
     margin-bottom:30px;
+    animation:wa-glow 2.4s ease-in-out infinite;
 }
 
 .gold-button:hover{
     transform:translateY(-2px);
-    box-shadow:0 8px 25px rgba(229, 169, 60, 0.5);
+    box-shadow:0 8px 28px rgba(37, 211, 102, 0.6);
 }
 
 .gold-button-left{
@@ -186,26 +218,26 @@ body{display:flex;justify-content:center;align-items:center;padding:15px;overflo
     justify-content:center;
     width:40px;
     height:40px;
-    background-color:rgba(0, 0, 0, 0.15);
+    background-color:rgba(255, 255, 255, 0.22);
     border-radius:50%;
 }
 
 .gold-button-left i{
-    font-size:20px;
-    color:#121212;
+    font-size:22px;
+    color:#ffffff;
 }
 
 .gold-button-text{
     font-size:20px;
     font-weight:800;
-    color:#000000;
+    color:#ffffff;
     flex-grow:1;
     text-align:center;
 }
 
 .gold-button-right i{
     font-size:20px;
-    color:#000000;
+    color:#ffffff;
 }
 
 .instruction-text{
@@ -235,10 +267,10 @@ body{display:flex;justify-content:center;align-items:center;padding:15px;overflo
     
     <!-- الترحيب واسم الصفحة -->
     <div class="welcome-title">أهلاً بك في</div>
-    <div class="brand-name">Abeer</div>
+    <div class="brand-name">ريم</div>
 
     <!-- الشعار مع علامة التوثيق -->
-    <a href="هان رابط الواتس اب مع رسالة الترحيب ">
+    <a href="هان رابط الواتس اب مع رسالة الترحيب " class="logo-wrapper">
         <div class="logo-circle">
             <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
                 <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
@@ -269,7 +301,7 @@ body{display:flex;justify-content:center;align-items:center;padding:15px;overflo
     <!-- خط فاصل ذهبي -->
     <div class="gold-line"></div>
 
-    <!-- الزر الذهبي للطلب -->
+    <!-- الزر الأخضر للطلب -->
     <a href="هان رابط الواتس اب مع رسالة الترحيب" class="gold-button">
         <div class="gold-button-left">
             <i class="fa-brands fa-whatsapp"></i>
@@ -285,9 +317,9 @@ body{display:flex;justify-content:center;align-items:center;padding:15px;overflo
         اضغط على شعار المتجر أو شعار واتساب أو الزر لفتح المحادثة.
     </div>
 
-    <div class="phone-display">972567747582</div>
+    <div class="phone-display">972524069344</div>
 
 </main>
 
 </body>
-                  </html>
+</html>
